@@ -15,7 +15,7 @@ export FMTRANSFER_ROOT=<path/to/workdir>
 
 PKE scripts default `--wd` to the current directory when `FMTRANSFER_ROOT` is unset. Foundation-model scripts in `scripts/` and `analysis/` resolve paths through `config/paths.py`, which defaults to `./data` next to the repository when `FMTRANSFER_ROOT` is unset.
 
-Maintainer: Sarwan Ali, Columbia University, `sarwanpasha@gmail.com`.
+Maintainer: Sarwan Ali, Columbia University, `sa4559@cumc.columbia.edu`.
 
 ## What PKE does
 
