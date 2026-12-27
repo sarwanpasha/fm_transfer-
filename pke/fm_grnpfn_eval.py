@@ -18,7 +18,7 @@ METHODS = ["grnpfn", "pke", "ridge", "intercept"]
 
 
 def main():
-    p = argparse.ArgumentParser(); p.add_argument("--wd", default="."); p.add_argument("--model", required=True); p.add_argument("--grnpfn-src", required=True)
+    p = argparse.ArgumentParser(); p.add_argument("--wd", default=os.environ.get("FMTRANSFER_ROOT", ".")); p.add_argument("--model", required=True); p.add_argument("--grnpfn-src", required=True)
     p.add_argument("--dataset", required=True); p.add_argument("--seeds", type=int, nargs="*", default=[0, 1, 2]); p.add_argument("--fseeds", type=int, nargs="*", default=[0, 1, 2])
     p.add_argument("--min-cells", type=int, default=30); p.add_argument("--pergene", action="store_true"); a = p.parse_args()
     sys.path.insert(0, a.grnpfn_src)

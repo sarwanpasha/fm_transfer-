@@ -4,7 +4,7 @@ resamples doubles (the same double in all subsamples together), giving one CI pe
 import glob, json, os, sys
 import numpy as np
 
-W = sys.argv[1] if len(sys.argv) > 1 else "."
+W = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("FMTRANSFER_ROOT", ".")
 R = os.path.join(W, "results"); DS = ["Norman", "Wessels", "TianIPSC", "TianNeuron", "Sciplex"]; out = {}; lines = []
 rng = np.random.default_rng(0)
 

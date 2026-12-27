@@ -1,0 +1,28 @@
+# Local data, results, and caches (never commit)
+data/
+results/
+hf_cache/
+figures_out/
+examples/mwe_out/
+*.h5ad
+*.npz
+*.xlsx
+*.pickle
+*.pt
+
+# Environments
+env_*/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Scheduler logs
+*.out
+slurm-*.out
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
