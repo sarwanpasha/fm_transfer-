@@ -1,0 +1,9 @@
+# Environment for the pair-kernel ensemble (PKE) pipeline (CPU; Python 3.10+).
+numpy
+scipy
+scikit-learn
+anndata
+scanpy
+openpyxl
+matplotlib
+h5py

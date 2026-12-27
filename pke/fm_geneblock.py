@@ -6,7 +6,7 @@ Output: results/geneblock.json.  Usage: fm_geneblock.py W [--B 2000]"""
 import glob, json, os, sys
 import numpy as np
 
-W = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else "."
+W = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else os.environ.get("FMTRANSFER_ROOT", ".")
 B = int(sys.argv[sys.argv.index("--B") + 1]) if "--B" in sys.argv else 2000
 R = os.path.join(W, "results"); out = {}; lines = []
 

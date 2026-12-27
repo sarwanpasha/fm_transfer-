@@ -1,4 +1,4 @@
-"""Publication figures for the PKE paper. Run: python make_figs.py (reads numbers from figdata.py)."""
+"""Publication figures for the PKE paper. Run: python make_figures.py (reads numbers from figdata.py)."""
 import numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt

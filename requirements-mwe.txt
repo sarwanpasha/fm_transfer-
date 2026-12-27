@@ -1,0 +1,4 @@
+# Lightweight environment for the minimum working example (CPU; Python 3.10+).
+# The example uses the shipped PKE implementation, which needs only numpy.
+numpy
+matplotlib

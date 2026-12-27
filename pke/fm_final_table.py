@@ -3,7 +3,7 @@ PKE (pke.json, 5 runs x 3 fold-seeds): ridge R2, main method (pke_anova_nngp) R2
 GEARS (gears.json from fm_gears_merge.py, runs s0,s1, fold-seed 0): GEARS d vs ridge and GEARS-own-interaction d_gi (mean over runs, #runs CI<0)."""
 import glob, json, os, sys
 import numpy as np
-WD = sys.argv[1] if len(sys.argv) > 1 else "."
+WD = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("FMTRANSFER_ROOT", ".")
 M = "pke_anova_nngp"; rows = []
 hdr = f"{'dataset':11s} {'split':8s} | {'ridge':>6s} {'PKE':>6s} {'dPKE':>7s} {'win':>4s} {'rhoPKE':>7s} {'rhoRdg':>7s} | {'dGEARS':>7s} {'dGEARSgi':>8s} {'GEARS<0':>7s}"
 lines = [hdr, "-" * len(hdr)]

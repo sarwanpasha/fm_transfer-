@@ -4,7 +4,7 @@ pool (linear interpolation of the mean curve), the saving relative to random sel
 the design path (area between curves), with 95% CIs from 2,000 bootstrap resamples of units."""
 import glob, json, os, sys
 import numpy as np
-W = sys.argv[1] if len(sys.argv) > 1 else "."; out = {}; rng = np.random.default_rng(0)
+W = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("FMTRANSFER_ROOT", "."); out = {}; rng = np.random.default_rng(0)
 
 
 def needed(ns, mc, target):

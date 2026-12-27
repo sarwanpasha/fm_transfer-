@@ -1,7 +1,7 @@
 """Summarize fm_dl.py outputs: R2 pooled over folds and subsamples per dataset, model and split."""
 import glob, json, os, sys
 import numpy as np
-W = sys.argv[1] if len(sys.argv) > 1 else "."; out = {}
+W = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("FMTRANSFER_ROOT", "."); out = {}
 for ds in ["Norman", "Wessels", "TianIPSC", "TianNeuron"]:
     for model in ["gperturb", "cpa"]:
         for sc in ["random", "genegrp"]:

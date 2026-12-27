@@ -4,15 +4,20 @@ environment variable (or a local default), so no machine-specific or personal
 paths are hard-coded anywhere in the codebase.
 
 Usage:
-    export FMTRANSFER_ROOT=/path/to/your/data
-    # or leave unset to use ./data relative to the repository
+    export FMTRANSFER_ROOT=<path/to/workdir>
+    # Foundation-model scripts: if unset, ROOT defaults to ./data next to the repo.
+    # PKE scripts: if unset, --wd defaults to the current directory.
 
-Directory layout expected under FMTRANSFER_ROOT:
+Directory layout expected under FMTRANSFER_ROOT for the foundation-model analyses:
     norman/perturb_processed.h5ad          (GEARS-processed Norman 2019)
     wessels/WesselsSatija2023.h5ad         (scPerturb Wessels/CaRPool-seq)
     scGPT_human/{best_model.pt,args.json,vocab.json}
     hf_cache/                              (HuggingFace cache for Geneformer)
+    norman_labeled/norman_2019_adata.h5ad  (program labels; optional)
     *.npz                                  (extracted embeddings, written here)
+
+PKE scripts read scPerturb files from $FMTRANSFER_ROOT/data/ and write
+$FMTRANSFER_ROOT/results/. See README.md.
 """
 import os
 

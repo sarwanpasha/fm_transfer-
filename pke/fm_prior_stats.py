@@ -22,7 +22,7 @@ def cell_stats(C, ix):
 
 
 def main():
-    p = argparse.ArgumentParser(); p.add_argument("--wd", default="."); p.add_argument("--datasets", nargs="*", default=["Norman", "Wessels"])
+    p = argparse.ArgumentParser(); p.add_argument("--wd", default=os.environ.get("FMTRANSFER_ROOT", ".")); p.add_argument("--datasets", nargs="*", default=["Norman", "Wessels"])
     p.add_argument("--min-cells", type=int, default=30); a = p.parse_args(); out = {}
     for ds in a.datasets:
         genes, singles, doubles, C, cells = load(a.wd, ds, a.min_cells)
